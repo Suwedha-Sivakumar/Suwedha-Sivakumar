@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Sivakumar Suwedha · Assistant Marketing Manager · Associate Full Stack Developer <br><br>> "Empowering students through technology and creativity."<br><br>💻 Passionate Full Stack Developer | 🎨 Creative Campaign Strategist | 🚀 Lifelong Learner  <br><br>📚 Currently pursuing BIT at University of Moratuwa <br><br>🎓Forever a student of design, accessibility, and web performance<br>
+# Sivakumar Suwedha · Associate Full Stack Developer · Assistant Marketing Manager <br><br>> "Empowering students through technology and creativity."<br><br>💻 Passionate Full Stack Developer | 🎨 Creative Campaign Strategist | 🚀 Lifelong Learner  <br><br>📚 Currently pursuing BIT at University of Moratuwa <br><br>🎓Forever a student of design, accessibility, and web performance<br>
 
 
 ## 🌐 Socials:
